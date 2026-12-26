@@ -1,0 +1,24 @@
+{
+  "name": "365 Days Savings & Expense Manager",
+  "short_name": "365 Savings",
+  "description": "Daily savings challenge, expense tracker and monthly reports, private and offline.",
+  "id": "./",
+  "start_url": "./#dashboard",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6fb",
+  "theme_color": "#0f766e",
+  "categories": ["finance", "productivity", "lifestyle"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ],
+  "shortcuts": [
+    { "name": "Record today's savings", "url": "./#challenge" },
+    { "name": "Add an expense", "url": "./#expenses" },
+    { "name": "Backup & Restore", "url": "./#backup" }
+  ]
+}

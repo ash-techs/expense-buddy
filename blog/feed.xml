@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>365 Days Savings Blog</title>
+  <link>https://ash-techs.github.io/expense-buddy/blog/</link>
+  <atom:link href="https://ash-techs.github.io/expense-buddy/blog/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Guides on the 365-day savings challenge, expense tracking and saving habits.</description>
+  <language>en</language>
+  <lastBuildDate>Sat, 26 Dec 2026 09:00:00 GMT</lastBuildDate>
+  <item>
+    <title>10 Small Daily Habits That Make Saving Money Easier</title>
+    <link>https://ash-techs.github.io/expense-buddy/blog/daily-saving-habits/</link>
+    <guid isPermaLink="true">https://ash-techs.github.io/expense-buddy/blog/daily-saving-habits/</guid>
+    <pubDate>Sat, 26 Dec 2026 09:00:00 GMT</pubDate>
+    <description>Ten practical, low-effort habits that help you save money every day, from paying yourself first to protecting your streak, and how to make them stick.</description>
+  </item>
+  <item>
+    <title>Expense Tracking for Beginners: A Simple Category System That Works</title>
+    <link>https://ash-techs.github.io/expense-buddy/blog/track-expenses-by-category/</link>
+    <guid isPermaLink="true">https://ash-techs.github.io/expense-buddy/blog/track-expenses-by-category/</guid>
+    <pubDate>Sat, 26 Dec 2026 09:00:00 GMT</pubDate>
+    <description>Track where your money goes with eight simple expense categories. Learn what belongs in each one, how to review your monthly breakdown, and how to cut spending without stress.</description>
+  </item>
+  <item>
+    <title>How to Adjust the 365-Day Savings Challenge for Your Currency and Income</title>
+    <link>https://ash-techs.github.io/expense-buddy/blog/savings-challenge-in-any-currency/</link>
+    <guid isPermaLink="true">https://ash-techs.github.io/expense-buddy/blog/savings-challenge-in-any-currency/</guid>
+    <pubDate>Sat, 26 Dec 2026 09:00:00 GMT</pubDate>
+    <description>The 10 + 5 per day challenge totals 335,800. Learn how to scale the daily formula for any currency (dollars, euros, rupees, yen and more) so the goal fits your income.</description>
+  </item>
+  <item>
+    <title>How to Back Up Your Savings Data (and Why Browser Storage Needs It)</title>
+    <link>https://ash-techs.github.io/expense-buddy/blog/how-to-back-up-your-savings-data/</link>
+    <guid isPermaLink="true">https://ash-techs.github.io/expense-buddy/blog/how-to-back-up-your-savings-data/</guid>
+    <pubDate>Sat, 26 Dec 2026 09:00:00 GMT</pubDate>
+    <description>Your savings records live in your browser. Learn what can erase them, how to download a JSON or CSV backup, and how to restore, merge or move data to a new device.</description>
+  </item>
+  <item>
+    <title>The 365-Day Savings Challenge: How It Works and How Much You Will Save</title>
+    <link>https://ash-techs.github.io/expense-buddy/blog/365-day-savings-challenge-guide/</link>
+    <guid isPermaLink="true">https://ash-techs.github.io/expense-buddy/blog/365-day-savings-challenge-guide/</guid>
+    <pubDate>Sat, 26 Dec 2026 09:00:00 GMT</pubDate>
+    <description>A complete guide to the 365-day savings challenge: the daily formula (10, 15, 20…), monthly totals for 2027, the full 335,800 result and tips to stay consistent.</description>
+  </item>
+</channel>
+</rss>
